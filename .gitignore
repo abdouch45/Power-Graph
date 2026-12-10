@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv
+venv/
+.env
+
+# Dataset (download it, see README)
+graph/data
+graph/data/
+data_pf_opf/
+*.mat
+*.zip
+*.tar.gz
+
+# Model weights
+*.pth
+*.pt
+*.ckpt
+
+# Training logs
+*.log
+
+# IDE
+.idea/
+.vscode/

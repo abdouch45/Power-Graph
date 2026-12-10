@@ -1,0 +1,29 @@
+== building dataset caches 11:22:19
+cache ok ieee24 binary 11:27:12
+cache ok ieee24 multiclass 11:27:23
+cache ok ieee24 regression 11:27:34
+cache ok ieee39 binary 11:28:38
+cache ok ieee39 multiclass 11:29:43
+cache ok ieee39 regression 11:30:48
+cache ok uk binary 11:33:50
+cache ok uk multiclass 11:36:52
+cache ok uk regression 11:39:56
+cache ok ieee118 binary 11:48:01
+cache ok ieee118 multiclass 11:56:04
+cache ok ieee118 regression 12:04:12
+== training 12:04:12
+done ieee24 binary transformer seed 0 12:12:47
+done ieee24 binary transformer seed 100 12:12:47
+done ieee24 binary transformer seed 700 12:12:47
+done ieee24 multiclass transformer seed 0 12:12:47
+done ieee24 binary transformer seed 300 12:12:49
+done ieee24 binary transformer seed 1000 12:12:50
+done ieee24 regression gin seed 0 12:16:44
+done ieee24 regression gin seed 100 12:16:50
+done ieee24 multiclass transformer seed 700 12:20:43
+done ieee24 multiclass transformer seed 300 12:20:43
+done ieee24 regression gin seed 300 12:20:43
+done ieee24 multiclass transformer seed 1000 12:20:44
+done ieee24 multiclass transformer seed 100 12:20:44
+done ieee24 regression gin seed 700 12:20:46
+done ieee24 regression gin seed 1000 12:24:36

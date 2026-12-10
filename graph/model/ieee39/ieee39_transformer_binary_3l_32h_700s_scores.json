@@ -1,0 +1,1 @@
+{"test_loss": 0.0213242769241333, "test_acc": 0.9925000071525574, "test_balanced_acc": 0.9837462061747777, "test_f1_score": 0.9925064593624193, "test_roc_auc": 0.9985236220472441, "test_precision": 0.9925136453697795, "test_recall": 0.9925}

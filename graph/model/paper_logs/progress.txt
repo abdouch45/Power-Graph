@@ -1,0 +1,75 @@
+== building dataset caches 14:27:55
+cache ok ieee24 binary 14:28:09
+cache ok ieee24 multiclass 14:28:22
+cache ok ieee24 regression 14:28:34
+cache ok ieee39 binary 14:28:47
+cache ok ieee39 multiclass 14:28:59
+cache ok ieee39 regression 14:29:12
+cache ok uk binary 14:29:24
+cache ok uk multiclass 14:29:37
+cache ok uk regression 14:29:50
+cache ok ieee118 binary 14:30:03
+cache ok ieee118 multiclass 14:30:16
+cache ok ieee118 regression 14:30:29
+== training 14:30:29
+done ieee24 binary transformer seed 1000 14:31:46
+done ieee24 multiclass transformer seed 0 14:31:46
+done ieee24 binary transformer seed 700 14:31:47
+done ieee24 binary transformer seed 300 14:31:47
+done ieee24 binary transformer seed 0 14:31:47
+done ieee24 binary transformer seed 100 14:31:47
+done ieee24 regression gin seed 0 14:32:02
+done ieee24 regression gin seed 100 14:32:02
+done ieee24 multiclass transformer seed 100 14:32:03
+done ieee24 multiclass transformer seed 300 14:32:03
+done ieee24 multiclass transformer seed 700 14:32:03
+done ieee24 multiclass transformer seed 1000 14:32:03
+done ieee24 regression gin seed 300 14:32:18
+done ieee24 regression gin seed 700 14:32:18
+done ieee24 regression gin seed 1000 14:32:19
+done ieee39 binary transformer seed 0 14:55:01
+done ieee39 binary transformer seed 1000 14:55:10
+done ieee39 binary transformer seed 100 14:55:11
+done ieee39 binary transformer seed 300 14:55:44
+done ieee39 binary transformer seed 700 14:55:45
+done ieee39 multiclass transformer seed 0 14:55:59
+done ieee39 regression transformer seed 0 15:14:32
+done ieee39 regression transformer seed 100 15:14:44
+done ieee39 multiclass transformer seed 700 15:17:57
+done ieee39 multiclass transformer seed 300 15:18:40
+done ieee39 multiclass transformer seed 100 15:18:54
+done ieee39 multiclass transformer seed 1000 15:19:17
+done ieee39 regression transformer seed 300 15:33:09
+done ieee39 regression transformer seed 700 15:33:33
+done ieee39 regression transformer seed 1000 15:37:10
+done uk binary gin seed 0 15:56:36
+done uk binary gin seed 100 15:57:25
+done uk binary gin seed 300 15:57:30
+done uk binary gin seed 700 16:11:22
+FAILED uk multiclass gin seed 0
+done uk binary gin seed 1000 16:12:09
+FAILED uk multiclass gin seed 300
+FAILED uk multiclass gin seed 100
+FAILED uk multiclass gin seed 700
+FAILED uk multiclass gin seed 1000
+FAILED uk regression transformer seed 0
+FAILED uk regression transformer seed 100
+FAILED uk regression transformer seed 300
+FAILED uk regression transformer seed 700
+FAILED uk regression transformer seed 1000
+done ieee118 binary gin seed 0 17:57:28
+done ieee118 binary gin seed 100 18:15:42
+done ieee118 binary gin seed 300 18:15:58
+done ieee118 binary gin seed 700 18:34:09
+done ieee118 binary gin seed 1000 18:36:42
+FAILED ieee118 multiclass gin seed 0
+done ieee118 multiclass gin seed 100 19:10:31
+done ieee118 multiclass gin seed 300 19:26:37
+done ieee118 multiclass gin seed 700 19:26:43
+done ieee118 regression gin seed 0 19:46:30
+done ieee118 multiclass gin seed 1000 19:47:10
+done ieee118 regression gin seed 100 19:47:27
+done ieee118 regression gin seed 300 20:08:06
+done ieee118 regression gin seed 700 20:15:46
+done ieee118 regression gin seed 1000 20:16:21
+== all done 20:16:21

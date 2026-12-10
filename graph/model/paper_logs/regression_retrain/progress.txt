@@ -1,0 +1,22 @@
+== start 22:19:18
+done uk seed 0 23:09:51
+done ieee118 seed 100 23:26:34
+done ieee118 seed 0 23:27:44
+done ieee118 seed 300 23:27:51
+done ieee118 seed 1000 23:28:05
+done ieee118 seed 700 23:28:17
+done ieee39 seed 0 23:47:20
+done ieee39 seed 100 23:47:37
+done uk seed 100 00:02:06
+done ieee39 seed 300 00:06:44
+done ieee39 seed 700 00:06:59
+done uk seed 300 00:18:53
+done ieee24 seed 100 00:19:38
+done ieee24 seed 0 00:19:53
+done uk seed 1000 00:20:32
+done ieee39 seed 1000 00:20:52
+done uk seed 700 00:20:54
+done ieee24 seed 300 00:28:05
+done ieee24 seed 700 00:28:25
+done ieee24 seed 1000 00:28:28
+== all done 00:28:28
